@@ -1,83 +1,74 @@
-<h1 align="center">Hi there, I'm Mónica 👋</h1>
+# Hi there, I'm Mónica 👋
 
-<p align="center">💻 Laravel Back-End Developer | 📊 Big Data Engineering | PHP • Python • SQL</p>
-
----
-
-### 🚀 About Me
-
-I'm a **web developer** specialized in **back-end development with PHP and Laravel**, currently expanding my skill set in **Big Data Engineering**. I enjoy building scalable, well-structured applications, and writing clean code that solves real problems.
-
-- 💡 I’ve worked with **Laravel**, **FilamentPHP**, and **CodeIgniter** for building modular and efficient web apps  
-- 🧪 I’ve explored the basics of **Symfony** and plan to deepen my knowledge gradually  
-- 💾 Experienced in **MySQL** and **PostgreSQL**, with REST API integrations  
-- 🌐 Front-end experience using **JavaScript**, **Bootstrap**, **Blade**, and **React**  
-- 📊 Currently learning **Spark**, **Python**, and data pipeline design as part of my Big Data Master’s
+💻 Senior Backend Developer (Laravel & PHP) | Python | SQL | AI-powered applications
 
 ---
 
-### 🛠 What I'm Doing Now
+## 🚀 About Me
 
-- Developing robust web applications using **PHP**, mainly with **Laravel** and **CodeIgniter**  
-- Currently working on an **internal corporate intranet** using **Laravel + Filament**, focused on operational efficiency and internal data management  
-- Designing and implementing RESTful API integrations, including testing and documentation with **Swagger** and **Postman**  
-- Managing and optimizing **relational databases** (MySQL and PostgreSQL) for performance, storage, and maintenance  
-- Collaborating on the **front-end** with **JavaScript**, enhancing UI/UX and overall usability
+Backend developer with solid experience in PHP (Laravel) and Python, recently promoted to a senior role after taking ownership of projects and mentoring junior developers.
+
+I focus on building scalable systems, clean architectures, and practical applications that solve real problems. I enjoy designing APIs, working with data, and exploring how AI can be integrated into backend systems.
 
 ---
 
-### 🔧 Tech Stack
+## 🛠 What I'm Doing Now
 
-**Languages & Frameworks:**  
-`PHP` `Laravel` `FilamentPHP` `CodeIgniter` `Symfony (basic)` `Python` `JavaScript` `C#` `Java` `React` `HTML` `CSS` `Blade`
-
-**Databases:**  
-`MySQL` `PostgreSQL`
-
-**Data & Big Data:**  
-`Apache Spark` `Hive` `ETL Pipelines` `Data Analysis`
-
-**Tools:**  
-`Git` `Bitbucket` `Jira Cloud` `Swagger API` `Postman` `WordPress`
+- Developing backend applications using PHP (Laravel, CodeIgniter)
+- Designing and integrating REST APIs
+- Managing and optimizing relational databases (MySQL, PostgreSQL)
+- Building AI-driven applications in Python (FastAPI, automation, content generation)
+- Mentoring junior developers and contributing to technical decisions
 
 ---
 
-### 📌 Projects
+## 🔧 Tech Stack
 
-- 💰 **Personal Finance App** – Budget tracker with dashboards, categorization, and savings goals  
-- ☁️ **Private Cloud System** – Secure self-hosted file manager  
-- 🤖 **AI Tips App** – Daily personalized tips powered by intelligent notifications  
-- 📹 **The Chronicler of Time (YouTube)** – AI-generated historical content (scripts, voice, visuals)
+### Backend
+PHP (Laravel, CodeIgniter), Python (FastAPI), SQL
 
----
+### Databases
+MySQL, PostgreSQL
 
-### 📚 Education
+### Architecture & Concepts
+API Design, System Design, Scalable Systems, Clean Code
 
-**🎓 Master in Big Data Engineering**  
-*MEDAC (Nov 2024 – Jun 2025)*  
-Focus on large-scale data processing with Apache Spark, Hive, and Python. Building ETL pipelines, data analysis, and system optimization.
-
-**🎓 Higher National Diploma in Multi-platform App Development**  
-*Centro de FP Océano Atlántico (Sept 2020 – Jun 2022)*  
-Technical training in the development of apps for desktop, web, and mobile using Java, SQL, and relational databases.  
-Solid foundations in OOP, UI design, data access, and cross-platform deployment.
+### Tools
+Git, Postman, Swagger, Jira
 
 ---
 
-### 🌍 Languages
+## 📌 Projects
 
-- Spanish: Native  
-- English: C1  
+### 🤖 AI-Powered Daily Tips Service
+Backend service that delivers personalized daily tips using Python and AI.  
+Includes RSS ingestion, automated processing, and AI-based content generation.
+
+### 📚 Library Management Application
+Desktop application built in Python for managing structured library data.  
+Focus on data modeling, filtering systems, and usability.
 
 ---
 
-### 📬 Let's Connect
+## 📚 Education
 
-- [LinkedIn](https://www.linkedin.com/in/monicamgi)  
+🎓 Professional Master's in Big Data Engineering  
+MEDAC (2024 – 2025)
+
+🎓 Higher Technician Diploma in Cross-Platform Application Development  
+Centro de FP Océano Atlántico (2020 – 2022)
+
+---
+
+## 🌍 Languages
+
+- Spanish — Native  
+- English — Professional working proficiency  
+- French — Limited working proficiency  
+
+---
+
+## 📬 Let's Connect
+
+- LinkedIn  
 - 📧 triumph3147@protonmail.com
-
-<!--
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=monicamgi&show_icons=true&theme=default" alt="GitHub stats" />
-</p>
--->
