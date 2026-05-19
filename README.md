@@ -1,58 +1,84 @@
 # Hi there, I'm Mónica 👋
 
-💻 Senior Backend Developer (Laravel & PHP) | Python | SQL | AI-powered applications
+💻 Backend Engineer | PHP (Laravel), Python & SQL | REST APIs & AI-powered Applications
 
 ---
 
 ## 🚀 About Me
 
-Backend developer with solid experience in PHP (Laravel) and Python, recently promoted to a senior role after taking ownership of projects and mentoring junior developers.
+Backend developer with experience in PHP/Laravel, Python and SQL, focused on backend systems, REST APIs and production environments.
 
-I focus on building scalable systems, clean architectures, and practical applications that solve real problems. I enjoy designing APIs, working with data, and exploring how AI can be integrated into backend systems.
+Currently working on scalable backend applications, API integrations and AI-powered projects using technologies such as FastAPI and SQLAlchemy.
+
+Interested in clean architecture, automation, data-driven systems and practical AI applications.
 
 ---
 
-## 🛠 What I'm Doing Now
+## 🛠 What I'm Currently Working On
 
-- Developing backend applications using PHP (Laravel, CodeIgniter)
-- Designing and integrating REST APIs
-- Managing and optimizing relational databases (MySQL, PostgreSQL)
-- Building AI-driven applications in Python (FastAPI, automation, content generation)
-- Mentoring junior developers and contributing to technical decisions
+- Backend development with PHP (Laravel, CodeIgniter)
+- REST API design and integration
+- Database management and optimization (MySQL/PostgreSQL)
+- AI-driven applications with Python and FastAPI
+- Automation workflows and scalable backend systems
+- Technical coordination and junior mentoring
 
 ---
 
 ## 🔧 Tech Stack
 
 ### Backend
-PHP (Laravel, CodeIgniter), Python (FastAPI), SQL
+- PHP (Laravel, CodeIgniter)
+- Python (FastAPI)
+- SQL
 
 ### Databases
-MySQL, PostgreSQL
+- MySQL
+- PostgreSQL
 
 ### Architecture & Concepts
-API Design, System Design, Scalable Systems, Clean Code
+- API Design
+- Backend Architecture
+- Scalable Systems
+- Clean Code
 
 ### Tools
-Git, Postman, Swagger, Jira
+- Git
+- Swagger/OpenAPI
+- Postman
+- Jira
 
 ---
 
 ## 📌 Projects
 
 ### 🤖 AI-Powered Daily Tips Service
-Backend service that delivers personalized daily tips using Python and AI.  
-Includes RSS ingestion, automated processing, and AI-based content generation.
+
+Backend service focused on personalized content delivery using Python, FastAPI and AI-powered workflows.
+
+Features include:
+- RSS ingestion pipelines
+- Automated content processing
+- AI-generated content
+- Scalable backend architecture
+
+---
 
 ### 📚 Library Management Application
-Desktop application built in Python for managing structured library data.  
-Focus on data modeling, filtering systems, and usability.
+
+Desktop application built with Python and SQLAlchemy for structured personal library management.
+
+Focused on:
+- Data modeling
+- Advanced filtering systems
+- Dynamic data visualization
+- Maintainable architecture
 
 ---
 
 ## 📚 Education
 
-🎓 Professional Master's in Big Data Engineering  
+🎓 Professional Master’s Degree in Big Data Engineering  
 MEDAC (2024 – 2025)
 
 🎓 Higher Technician Diploma in Cross-Platform Application Development  
@@ -62,13 +88,13 @@ Centro de FP Océano Atlántico (2020 – 2022)
 
 ## 🌍 Languages
 
-- Spanish — Native  
-- English — Professional working proficiency  
-- French — Limited working proficiency  
+- Spanish — Native
+- English — Full Professional Proficiency
+- French — Intermediate Proficiency
 
 ---
 
-## 📬 Let's Connect
+## 📬 Contact
 
-- LinkedIn  
+- LinkedIn
 - 📧 triumph3147@protonmail.com
